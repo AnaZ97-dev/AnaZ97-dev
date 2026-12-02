@@ -35,4 +35,4 @@ Aquí tienes algunos de los proyectos en los que he estado trabajando. ¡Echa un
 ### 📫 Contacto
 
 *   **LinkedIn:** [ana-zafra-492907390](https://www.linkedin.com/in/ana-zafra-492907390/)
-*   **Email:** anazafravallejo@icloud.com
+*   **Email:** anazafravallejo@gmail.com
