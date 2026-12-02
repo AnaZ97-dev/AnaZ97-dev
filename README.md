@@ -11,7 +11,7 @@ Estoy buscando mis primeras prácticas o un puesto junior donde pueda seguir apr
 ### 🛠️ Tecnologías y Herramientas
 
 *   **Frontend:** HTML5, CSS3, JavaScript, Tailwind CSS, Figma.
-*   **Backend y Programación:** Java (POO, JDBC, JavaFX), PHP y Python (nivel introductorio).
+*   **Backend y Programación:** Java (POO, JDBC, JavaFX), PHP y Python (ambos ultimos con nivel introductorio).
 *   **Bases de Datos:** MySQL, Oracle (PL/SQL), MongoDB.
 *   **Despliegue y Herramientas:** Docker, Git, GitHub.
 
